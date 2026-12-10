@@ -1,4 +1,4 @@
-# QALQON Offline AI Phishing Model (`FUSION-3`)
+# QALQON Offline AI Anti-Phishing Model (`FUSION-3`)
 
 Standalone runtime model bundle for **QALQON** (`uz.qalqon.security`).
 
