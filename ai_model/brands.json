@@ -1,0 +1,2310 @@
+{
+  "uzbekistan_brands": [
+    {
+      "name": "mygov",
+      "aliases": [
+        "mygov",
+        "my-gov",
+        "mygov24",
+        "my24gov",
+        "govmy",
+        "mygovuz"
+      ],
+      "official_domains": [
+        "gov.uz",
+        "my.gov.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "egov",
+      "aliases": [
+        "egov",
+        "e-gov",
+        "egovuz"
+      ],
+      "official_domains": [
+        "egov.uz",
+        "gov.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "soliq",
+      "aliases": [
+        "soliq",
+        "soliqservis",
+        "mysoliq",
+        "esoliq"
+      ],
+      "official_domains": [
+        "soliq.uz",
+        "soliqservis.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "yhxx",
+      "aliases": [
+        "yhxx",
+        "yhxbb",
+        "dyhxx",
+        "gai",
+        "road24"
+      ],
+      "official_domains": [
+        "yhxx.uz",
+        "yhxbb.uz",
+        "road24.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "iiv",
+      "aliases": [
+        "iiv",
+        "iivuz"
+      ],
+      "official_domains": [
+        "iiv.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    },
+    {
+      "name": "tashxis",
+      "aliases": [
+        "tashxis"
+      ],
+      "official_domains": [
+        "tashxis.uz",
+        "med.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "emaktab",
+      "aliases": [
+        "emaktab",
+        "kundalik"
+      ],
+      "official_domains": [
+        "emaktab.uz",
+        "kundalik.com",
+        "maktab.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "hemis",
+      "aliases": [
+        "hemis"
+      ],
+      "boundary_aliases": [
+        "hemis"
+      ],
+      "official_domains": [
+        "hemis.uz",
+        "edu.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "uzbmb",
+      "aliases": [
+        "uzbmb",
+        "dtm"
+      ],
+      "official_domains": [
+        "uzbmb.uz",
+        "dtm.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    },
+    {
+      "name": "mib",
+      "aliases": [
+        "mib",
+        "mibuz"
+      ],
+      "official_domains": [
+        "mib.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    },
+    {
+      "name": "bojxona",
+      "aliases": [
+        "bojxona",
+        "customsuz"
+      ],
+      "official_domains": [
+        "bojxona.uz",
+        "customs.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "adliya",
+      "aliases": [
+        "adliya",
+        "minjust",
+        "notarius"
+      ],
+      "official_domains": [
+        "adliya.uz",
+        "minjust.uz",
+        "e-notarius.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "davxizmat",
+      "aliases": [
+        "davxizmat",
+        "dxa"
+      ],
+      "official_domains": [
+        "davxizmat.uz",
+        "dxa.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "mehnat",
+      "aliases": [
+        "mehnat",
+        "mehnatuz"
+      ],
+      "official_domains": [
+        "mehnat.uz",
+        "gov.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    },
+    {
+      "name": "lexuz",
+      "aliases": [
+        "lexuz"
+      ],
+      "official_domains": [
+        "lex.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "xalqportal",
+      "aliases": [
+        "pmgov",
+        "xalqnaz"
+      ],
+      "official_domains": [
+        "pm.gov.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "cbu",
+      "aliases": [
+        "cbu",
+        "markaziybank"
+      ],
+      "official_domains": [
+        "cbu.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    },
+    {
+      "name": "uzkomnazorat",
+      "aliases": [
+        "uzkomnazorat",
+        "gisuz",
+        "csec"
+      ],
+      "official_domains": [
+        "uzkomnazorat.uz",
+        "csec.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "payme",
+      "aliases": [
+        "payme",
+        "paycom",
+        "paymeuz"
+      ],
+      "exclude_substr": [
+        "payment"
+      ],
+      "official_domains": [
+        "payme.uz",
+        "paycom.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "click",
+      "aliases": [
+        "clickuz",
+        "myclick",
+        "clickup"
+      ],
+      "official_domains": [
+        "click.uz",
+        "my.click.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "uzum",
+      "aliases": [
+        "uzum",
+        "uzumbank",
+        "uzumnasiya",
+        "uzummarket",
+        "uzumtezkor",
+        "apelsin"
+      ],
+      "official_domains": [
+        "uzum.uz",
+        "uzumbank.uz",
+        "uzumnasiya.uz",
+        "uzumtezkor.uz",
+        "apelsin.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "oson",
+      "aliases": [
+        "oson",
+        "osonpay"
+      ],
+      "boundary_aliases": [
+        "oson"
+      ],
+      "official_domains": [
+        "oson.uz",
+        "oson.com"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "paynet",
+      "aliases": [
+        "paynet",
+        "paynetuz"
+      ],
+      "exclude_substr": [
+        "payment"
+      ],
+      "official_domains": [
+        "paynet.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "humo",
+      "aliases": [
+        "humo",
+        "humocard"
+      ],
+      "boundary_aliases": [
+        "humo"
+      ],
+      "official_domains": [
+        "humocard.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "uzcard",
+      "aliases": [
+        "uzcard",
+        "uzkart"
+      ],
+      "official_domains": [
+        "uzcard.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "alif",
+      "aliases": [
+        "alif",
+        "alifbank",
+        "alifnasiya",
+        "alifshop",
+        "alifmobi"
+      ],
+      "boundary_aliases": [
+        "alif"
+      ],
+      "official_domains": [
+        "alif.uz",
+        "alifshop.uz",
+        "alifnasiya.uz",
+        "alifbank.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "anorbank",
+      "aliases": [
+        "anorbank",
+        "anorpay"
+      ],
+      "official_domains": [
+        "anorbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "tbcbank",
+      "aliases": [
+        "tbcbank",
+        "tbcuz",
+        "tbc"
+      ],
+      "official_domains": [
+        "tbcbank.uz",
+        "tbc.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "humans",
+      "aliases": [
+        "humans",
+        "humansuz"
+      ],
+      "boundary_aliases": [
+        "humans"
+      ],
+      "official_domains": [
+        "humans.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "plum",
+      "aliases": [
+        "plum",
+        "myuzcard"
+      ],
+      "boundary_aliases": [
+        "plum"
+      ],
+      "official_domains": [
+        "plum.uz",
+        "myuzcard.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "beepul",
+      "aliases": [
+        "beepul"
+      ],
+      "official_domains": [
+        "beepul.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "upay",
+      "aliases": [
+        "upay",
+        "upayuz"
+      ],
+      "official_domains": [
+        "upay.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "multicard",
+      "aliases": [
+        "multicard",
+        "multipay"
+      ],
+      "official_domains": [
+        "multicard.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "octobank",
+      "aliases": [
+        "octobank",
+        "ravnaqbank"
+      ],
+      "official_domains": [
+        "octobank.uz",
+        "ravnaqbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "avo",
+      "aliases": [
+        "avo",
+        "avobank"
+      ],
+      "official_domains": [
+        "avo.uz",
+        "avobank.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "zoodpay",
+      "aliases": [
+        "zoodpay",
+        "zoodmall"
+      ],
+      "official_domains": [
+        "zoodpay.com",
+        "zoodmall.uz",
+        "zoodmall.com"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "paylov",
+      "aliases": [
+        "paylov"
+      ],
+      "official_domains": [
+        "paylov.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "unired",
+      "aliases": [
+        "unired"
+      ],
+      "official_domains": [
+        "unired.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "payway",
+      "aliases": [
+        "payway"
+      ],
+      "official_domains": [
+        "payway.uz"
+      ],
+      "category": "fintech"
+    },
+    {
+      "name": "nbu",
+      "aliases": [
+        "nbu",
+        "milliy"
+      ],
+      "official_domains": [
+        "nbu.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "xalqbank",
+      "aliases": [
+        "xalqbank",
+        "xbuz"
+      ],
+      "official_domains": [
+        "xb.uz",
+        "xalqbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "ipakyulibank",
+      "aliases": [
+        "ipakyulibank",
+        "ipakyuli",
+        "ipakbank"
+      ],
+      "official_domains": [
+        "ipakyulibank.uz",
+        "ipakyulibank.com"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "kapitalbank",
+      "aliases": [
+        "kapitalbank",
+        "kapital24"
+      ],
+      "official_domains": [
+        "kapitalbank.uz",
+        "kapital24.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "hamkorbank",
+      "aliases": [
+        "hamkorbank",
+        "hamkor"
+      ],
+      "official_domains": [
+        "hamkorbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "sqb",
+      "aliases": [
+        "sqb",
+        "sanoatqurilishbank",
+        "joyda"
+      ],
+      "official_domains": [
+        "sqb.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "asakabank",
+      "aliases": [
+        "asakabank",
+        "asaka"
+      ],
+      "official_domains": [
+        "asakabank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "ipotekabank",
+      "aliases": [
+        "ipotekabank",
+        "ipoteka"
+      ],
+      "official_domains": [
+        "ipotekabank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "agrobank",
+      "aliases": [
+        "agrobank",
+        "agrobankuz"
+      ],
+      "official_domains": [
+        "agrobank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "mikrokreditbank",
+      "aliases": [
+        "mikrokreditbank",
+        "mkbank",
+        "mavrid"
+      ],
+      "official_domains": [
+        "mkbank.uz",
+        "mkb.uz",
+        "mikrokreditbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "aloqabank",
+      "aliases": [
+        "aloqabank",
+        "zoomrad"
+      ],
+      "official_domains": [
+        "aloqabank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "turonbank",
+      "aliases": [
+        "turonbank"
+      ],
+      "official_domains": [
+        "turonbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "trastbank",
+      "aliases": [
+        "trastbank",
+        "trustbank"
+      ],
+      "official_domains": [
+        "trastbank.uz",
+        "trustbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "infinbank",
+      "aliases": [
+        "infinbank"
+      ],
+      "official_domains": [
+        "infinbank.com",
+        "infinbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "orientfinans",
+      "aliases": [
+        "ofb",
+        "orientfinans"
+      ],
+      "official_domains": [
+        "ofb.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "davrbank",
+      "aliases": [
+        "davrbank",
+        "davrmobile"
+      ],
+      "official_domains": [
+        "davrbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "tengebank",
+      "aliases": [
+        "tengebank",
+        "tenge24"
+      ],
+      "official_domains": [
+        "tengebank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "universalbank",
+      "aliases": [
+        "universalbank"
+      ],
+      "official_domains": [
+        "universalbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "asiaalliance",
+      "aliases": [
+        "aab",
+        "asiaalliance"
+      ],
+      "official_domains": [
+        "aab.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "garantbank",
+      "aliases": [
+        "garantbank"
+      ],
+      "official_domains": [
+        "garantbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "apexbank",
+      "aliases": [
+        "apexbank"
+      ],
+      "official_domains": [
+        "apexbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "poytaxtbank",
+      "aliases": [
+        "poytaxtbank"
+      ],
+      "official_domains": [
+        "poytaxtbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "hayotbank",
+      "aliases": [
+        "hayotbank"
+      ],
+      "official_domains": [
+        "hayotbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "smartbank",
+      "aliases": [
+        "smartbank"
+      ],
+      "official_domains": [
+        "smartbank.uz"
+      ],
+      "category": "banking"
+    },
+    {
+      "name": "brb",
+      "aliases": [
+        "brb",
+        "biznesrivojlantirish"
+      ],
+      "official_domains": [
+        "brb.uz"
+      ],
+      "category": "banking",
+      "boundary_only": true
+    },
+    {
+      "name": "uztelecom",
+      "aliases": [
+        "uztelecom",
+        "uzmobile",
+        "uzonline"
+      ],
+      "official_domains": [
+        "uztelecom.uz",
+        "uzmobile.uz",
+        "uzonline.uz"
+      ],
+      "category": "telecom"
+    },
+    {
+      "name": "ucell",
+      "aliases": [
+        "ucell",
+        "ucelluz"
+      ],
+      "official_domains": [
+        "ucell.uz"
+      ],
+      "category": "telecom"
+    },
+    {
+      "name": "beeline",
+      "aliases": [
+        "beeline",
+        "beelineuz"
+      ],
+      "official_domains": [
+        "beeline.uz",
+        "beeline.ru",
+        "beeline.kz"
+      ],
+      "category": "telecom"
+    },
+    {
+      "name": "mobiuz",
+      "aliases": [
+        "mobiuz",
+        "ums"
+      ],
+      "official_domains": [
+        "mobi.uz",
+        "ums.uz"
+      ],
+      "category": "telecom",
+      "boundary_only": true
+    },
+    {
+      "name": "uzpost",
+      "aliases": [
+        "uzpost",
+        "postuz"
+      ],
+      "official_domains": [
+        "pochta.uz",
+        "uzpost.uz",
+        "post.uz"
+      ],
+      "category": "logistics"
+    },
+    {
+      "name": "uzairways",
+      "aliases": [
+        "uzairways"
+      ],
+      "official_domains": [
+        "uzairways.com",
+        "uzairports.com"
+      ],
+      "category": "transport"
+    },
+    {
+      "name": "railway",
+      "aliases": [
+        "railwayuz",
+        "eticket",
+        "temiryol",
+        "uzrailpass"
+      ],
+      "official_domains": [
+        "railway.uz",
+        "eticket.railway.uz",
+        "uzrailpass.uz"
+      ],
+      "category": "transport"
+    },
+    {
+      "name": "olx",
+      "aliases": [
+        "olx",
+        "olxuz"
+      ],
+      "official_domains": [
+        "olx.uz",
+        "olx.ua",
+        "olx.pl",
+        "olx.kz",
+        "olx.com"
+      ],
+      "category": "commerce",
+      "boundary_only": true
+    },
+    {
+      "name": "avtoelon",
+      "aliases": [
+        "avtoelon",
+        "avtouz"
+      ],
+      "official_domains": [
+        "avtoelon.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "korzinka",
+      "aliases": [
+        "korzinka",
+        "korzinkago"
+      ],
+      "official_domains": [
+        "korzinka.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "texnomart",
+      "aliases": [
+        "texnomart"
+      ],
+      "official_domains": [
+        "texnomart.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "mediapark",
+      "aliases": [
+        "mediapark"
+      ],
+      "official_domains": [
+        "mediapark.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "asaxiy",
+      "aliases": [
+        "asaxiy"
+      ],
+      "official_domains": [
+        "asaxiy.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "yandexuz",
+      "aliases": [
+        "yandex",
+        "yandextaxi",
+        "yandexgo"
+      ],
+      "official_domains": [
+        "yandex.uz",
+        "yandex.ru",
+        "yandex.com",
+        "ya.ru"
+      ],
+      "category": "platform"
+    },
+    {
+      "name": "hududgaz",
+      "aliases": [
+        "hududgaz",
+        "hududgaztaminot"
+      ],
+      "official_domains": [
+        "hududgaz.uz"
+      ],
+      "category": "utility"
+    },
+    {
+      "name": "uzbekenergo",
+      "aliases": [
+        "uzbekenergo",
+        "hetuz"
+      ],
+      "official_domains": [
+        "uzbekenergo.uz",
+        "het.uz"
+      ],
+      "category": "utility"
+    },
+    {
+      "name": "uzsuvtaminot",
+      "aliases": [
+        "uzsuvtaminot",
+        "uzsuv"
+      ],
+      "official_domains": [
+        "uzsuv.uz"
+      ],
+      "category": "utility"
+    },
+    {
+      "name": "openbudget",
+      "aliases": [
+        "openbudget"
+      ],
+      "official_domains": [
+        "openbudget.uz"
+      ],
+      "category": "government"
+    },
+    {
+      "name": "express24",
+      "aliases": [
+        "express24"
+      ],
+      "official_domains": [
+        "express24.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "olcha",
+      "aliases": [
+        "olcha",
+        "olchauz"
+      ],
+      "official_domains": [
+        "olcha.uz"
+      ],
+      "category": "commerce"
+    },
+    {
+      "name": "dmed",
+      "aliases": [
+        "dmed",
+        "dmeduz"
+      ],
+      "official_domains": [
+        "dmed.uz"
+      ],
+      "category": "government",
+      "boundary_only": true
+    }
+  ],
+  "global_brands": [
+    {
+      "name": "google",
+      "aliases": [
+        "google",
+        "gmail",
+        "gdrive",
+        "gsuite",
+        "youtube"
+      ],
+      "official_domains": [
+        "google.com",
+        "gmail.com",
+        "youtube.com",
+        "google.co.uk",
+        "google.de",
+        "google.uz",
+        "googleapis.com",
+        "gstatic.com",
+        "googleusercontent.com",
+        "googlevideo.com",
+        "gvt1.com",
+        "gvt2.com",
+        "google.co.jp",
+        "google.fr",
+        "google.ru",
+        "google.ca",
+        "google.com.br",
+        "google.co.in"
+      ]
+    },
+    {
+      "name": "microsoft",
+      "aliases": [
+        "microsoft",
+        "office365",
+        "outlook",
+        "onedrive",
+        "sharepoint",
+        "livecom",
+        "xbox"
+      ],
+      "boundary_aliases": [
+        "xbox",
+        "outlook"
+      ],
+      "official_domains": [
+        "microsoft.com",
+        "office.com",
+        "outlook.com",
+        "live.com",
+        "onedrive.com",
+        "xbox.com",
+        "microsoftonline.com",
+        "azure.net",
+        "azure.com",
+        "microsoftonline.us",
+        "windows.net",
+        "msftauth.net",
+        "sharepoint.com",
+        "office365.com",
+        "skype.com",
+        "bing.com",
+        "msn.com"
+      ]
+    },
+    {
+      "name": "apple",
+      "aliases": [
+        "apple",
+        "icloud",
+        "appleid",
+        "itunes",
+        "appstore"
+      ],
+      "boundary_aliases": [
+        "apple"
+      ],
+      "official_domains": [
+        "apple.com",
+        "icloud.com",
+        "itunes.com",
+        "cdn-apple.com",
+        "mzstatic.com",
+        "me.com",
+        "apple-dns.net"
+      ]
+    },
+    {
+      "name": "paypal",
+      "aliases": [
+        "paypal"
+      ],
+      "official_domains": [
+        "paypal.com",
+        "paypal.me"
+      ]
+    },
+    {
+      "name": "amazon",
+      "aliases": [
+        "amazon",
+        "aws",
+        "primevideo"
+      ],
+      "boundary_aliases": [
+        "aws"
+      ],
+      "official_domains": [
+        "amazon.com",
+        "amazon.co.uk",
+        "amazon.de",
+        "amazon.jp",
+        "aws.amazon.com",
+        "amazonaws.com",
+        "cloudfront.net",
+        "primevideo.com",
+        "amazon.fr",
+        "amazon.it",
+        "amazon.es",
+        "amazon.ca",
+        "amazon.in",
+        "amazon.com.au"
+      ]
+    },
+    {
+      "name": "facebook",
+      "aliases": [
+        "facebook",
+        "fbcom",
+        "meta"
+      ],
+      "official_domains": [
+        "facebook.com",
+        "fb.com",
+        "meta.com",
+        "messenger.com",
+        "fbcdn.net",
+        "instagram.com",
+        "whatsapp.com",
+        "whatsapp.net"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "instagram",
+      "aliases": [
+        "instagram",
+        "insta"
+      ],
+      "boundary_aliases": [
+        "insta"
+      ],
+      "official_domains": [
+        "instagram.com",
+        "fb.com",
+        "facebook.com",
+        "meta.com",
+        "cdninstagram.com",
+        "fbcdn.net"
+      ]
+    },
+    {
+      "name": "whatsapp",
+      "aliases": [
+        "whatsapp"
+      ],
+      "official_domains": [
+        "whatsapp.com",
+        "whatsapp.net"
+      ]
+    },
+    {
+      "name": "telegram",
+      "aliases": [
+        "telegram",
+        "tgram",
+        "tgweb",
+        "tonkeeper",
+        "fragment"
+      ],
+      "official_domains": [
+        "telegram.org",
+        "t.me",
+        "telegram.me",
+        "tonkeeper.com",
+        "fragment.com"
+      ]
+    },
+    {
+      "name": "netflix",
+      "aliases": [
+        "netflix"
+      ],
+      "official_domains": [
+        "netflix.com"
+      ]
+    },
+    {
+      "name": "dhl",
+      "aliases": [
+        "dhl",
+        "dhlexpress"
+      ],
+      "official_domains": [
+        "dhl.com",
+        "dhl.de"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "fedex",
+      "aliases": [
+        "fedex"
+      ],
+      "official_domains": [
+        "fedex.com"
+      ]
+    },
+    {
+      "name": "ups",
+      "aliases": [
+        "ups",
+        "upsparcel"
+      ],
+      "official_domains": [
+        "ups.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "usps",
+      "aliases": [
+        "usps"
+      ],
+      "official_domains": [
+        "usps.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "binance",
+      "aliases": [
+        "binance"
+      ],
+      "official_domains": [
+        "binance.com",
+        "binance.us"
+      ]
+    },
+    {
+      "name": "coinbase",
+      "aliases": [
+        "coinbase"
+      ],
+      "official_domains": [
+        "coinbase.com"
+      ]
+    },
+    {
+      "name": "metamask",
+      "aliases": [
+        "metamask"
+      ],
+      "official_domains": [
+        "metamask.io"
+      ]
+    },
+    {
+      "name": "trustwallet",
+      "aliases": [
+        "trustwallet"
+      ],
+      "official_domains": [
+        "trustwallet.com"
+      ]
+    },
+    {
+      "name": "bybit",
+      "aliases": [
+        "bybit"
+      ],
+      "official_domains": [
+        "bybit.com"
+      ]
+    },
+    {
+      "name": "okx",
+      "aliases": [
+        "okx",
+        "okex"
+      ],
+      "official_domains": [
+        "okx.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "steam",
+      "aliases": [
+        "steam",
+        "steamcommunity",
+        "steampowered"
+      ],
+      "boundary_aliases": [
+        "steam"
+      ],
+      "official_domains": [
+        "steampowered.com",
+        "steamcommunity.com"
+      ]
+    },
+    {
+      "name": "discord",
+      "aliases": [
+        "discord",
+        "discordapp",
+        "discordnitro"
+      ],
+      "official_domains": [
+        "discord.com",
+        "discordapp.com",
+        "discord.gg"
+      ]
+    },
+    {
+      "name": "github",
+      "aliases": [
+        "github"
+      ],
+      "official_domains": [
+        "github.com"
+      ]
+    },
+    {
+      "name": "dropbox",
+      "aliases": [
+        "dropbox"
+      ],
+      "official_domains": [
+        "dropbox.com"
+      ]
+    },
+    {
+      "name": "adobe",
+      "aliases": [
+        "adobe",
+        "acrobat"
+      ],
+      "boundary_aliases": [
+        "adobe",
+        "acrobat"
+      ],
+      "official_domains": [
+        "adobe.com"
+      ]
+    },
+    {
+      "name": "docusign",
+      "aliases": [
+        "docusign"
+      ],
+      "official_domains": [
+        "docusign.com",
+        "docusign.net"
+      ]
+    },
+    {
+      "name": "stripe",
+      "aliases": [
+        "stripe"
+      ],
+      "boundary_aliases": [
+        "stripe"
+      ],
+      "official_domains": [
+        "stripe.com"
+      ]
+    },
+    {
+      "name": "visa",
+      "aliases": [
+        "visa",
+        "verifiedbyvisa"
+      ],
+      "official_domains": [
+        "visa.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "mastercard",
+      "aliases": [
+        "mastercard"
+      ],
+      "official_domains": [
+        "mastercard.com"
+      ]
+    },
+    {
+      "name": "chase",
+      "aliases": [
+        "chase",
+        "jpmorgan"
+      ],
+      "official_domains": [
+        "chase.com",
+        "jpmorgan.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "bankofamerica",
+      "aliases": [
+        "bankofamerica",
+        "bofa"
+      ],
+      "official_domains": [
+        "bankofamerica.com"
+      ]
+    },
+    {
+      "name": "wellsfargo",
+      "aliases": [
+        "wellsfargo"
+      ],
+      "official_domains": [
+        "wellsfargo.com"
+      ]
+    },
+    {
+      "name": "citibank",
+      "aliases": [
+        "citibank",
+        "citi"
+      ],
+      "official_domains": [
+        "citi.com",
+        "citibank.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "hsbc",
+      "aliases": [
+        "hsbc"
+      ],
+      "official_domains": [
+        "hsbc.com",
+        "hsbc.co.uk"
+      ]
+    },
+    {
+      "name": "barclays",
+      "aliases": [
+        "barclays"
+      ],
+      "official_domains": [
+        "barclays.co.uk",
+        "barclays.com"
+      ]
+    },
+    {
+      "name": "orange",
+      "aliases": [
+        "orange",
+        "orangebank"
+      ],
+      "official_domains": [
+        "orange.fr",
+        "orange.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "laposte",
+      "aliases": [
+        "laposte",
+        "colissimo"
+      ],
+      "official_domains": [
+        "laposte.fr",
+        "colissimo.fr"
+      ]
+    },
+    {
+      "name": "royalmail",
+      "aliases": [
+        "royalmail"
+      ],
+      "official_domains": [
+        "royalmail.com"
+      ]
+    },
+    {
+      "name": "sberbank",
+      "aliases": [
+        "sberbank",
+        "sber",
+        "sberid"
+      ],
+      "boundary_aliases": [
+        "sber"
+      ],
+      "official_domains": [
+        "sberbank.ru",
+        "sber.ru"
+      ]
+    },
+    {
+      "name": "tinkoff",
+      "aliases": [
+        "tinkoff",
+        "tbank"
+      ],
+      "boundary_aliases": [
+        "tbank"
+      ],
+      "official_domains": [
+        "tinkoff.ru",
+        "tbank.ru"
+      ]
+    },
+    {
+      "name": "vtb",
+      "aliases": [
+        "vtb",
+        "vtbonline"
+      ],
+      "official_domains": [
+        "vtb.ru"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "alfabank",
+      "aliases": [
+        "alfabank"
+      ],
+      "official_domains": [
+        "alfabank.ru",
+        "alfabank.com"
+      ]
+    },
+    {
+      "name": "gazprombank",
+      "aliases": [
+        "gazprombank"
+      ],
+      "official_domains": [
+        "gazprombank.ru"
+      ]
+    },
+    {
+      "name": "gosuslugi",
+      "aliases": [
+        "gosuslugi",
+        "esia"
+      ],
+      "boundary_aliases": [
+        "esia"
+      ],
+      "official_domains": [
+        "gosuslugi.ru"
+      ]
+    },
+    {
+      "name": "mailru",
+      "aliases": [
+        "mailru",
+        "vkcom",
+        "vkontakte"
+      ],
+      "official_domains": [
+        "mail.ru",
+        "vk.com",
+        "vk.ru"
+      ]
+    },
+    {
+      "name": "ozon",
+      "aliases": [
+        "ozon"
+      ],
+      "official_domains": [
+        "ozon.ru"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "wildberries",
+      "aliases": [
+        "wildberries",
+        "wbru"
+      ],
+      "official_domains": [
+        "wildberries.ru"
+      ]
+    },
+    {
+      "name": "avito",
+      "aliases": [
+        "avito"
+      ],
+      "official_domains": [
+        "avito.ru"
+      ]
+    },
+    {
+      "name": "kaspi",
+      "aliases": [
+        "kaspi",
+        "kaspikz",
+        "kaspigold"
+      ],
+      "official_domains": [
+        "kaspi.kz"
+      ]
+    },
+    {
+      "name": "halykbank",
+      "aliases": [
+        "halykbank",
+        "homebank"
+      ],
+      "official_domains": [
+        "halykbank.kz"
+      ]
+    },
+    {
+      "name": "roblox",
+      "aliases": [
+        "roblox"
+      ],
+      "official_domains": [
+        "roblox.com"
+      ]
+    },
+    {
+      "name": "linkedin",
+      "aliases": [
+        "linkedin"
+      ],
+      "official_domains": [
+        "linkedin.com"
+      ]
+    },
+    {
+      "name": "booking",
+      "aliases": [
+        "bookingcom"
+      ],
+      "official_domains": [
+        "booking.com"
+      ]
+    },
+    {
+      "name": "airbnb",
+      "aliases": [
+        "airbnb"
+      ],
+      "official_domains": [
+        "airbnb.com"
+      ]
+    },
+    {
+      "name": "cloudflare",
+      "aliases": [
+        "cloudflare"
+      ],
+      "official_domains": [
+        "cloudflare.com",
+        "cloudflare.net",
+        "cloudflareinsights.com",
+        "cloudflare-dns.com"
+      ]
+    },
+    {
+      "name": "shopee",
+      "aliases": [
+        "shopee"
+      ],
+      "official_domains": [
+        "shopee.com",
+        "shopee.com.my",
+        "shopee.sg",
+        "shopee.co.id",
+        "shopee.vn",
+        "shopee.co.th",
+        "shopee.ph",
+        "shopee.com.br",
+        "shopee.tw",
+        "shopee.cl",
+        "shopee.com.mx"
+      ]
+    },
+    {
+      "name": "pubg",
+      "aliases": [
+        "pubg",
+        "pubgmobile"
+      ],
+      "boundary_aliases": [
+        "pubg"
+      ],
+      "official_domains": [
+        "pubg.com",
+        "pubgmobile.com",
+        "krafton.com"
+      ]
+    },
+    {
+      "name": "ionos",
+      "aliases": [
+        "ionos",
+        "1and1"
+      ],
+      "official_domains": [
+        "ionos.com",
+        "ionos.de"
+      ]
+    },
+    {
+      "name": "godaddy",
+      "aliases": [
+        "godaddy"
+      ],
+      "official_domains": [
+        "godaddy.com"
+      ]
+    },
+    {
+      "name": "webmail",
+      "aliases": [
+        "roundcube",
+        "zimbra",
+        "cpanel",
+        "webmail"
+      ],
+      "official_domains": [],
+      "boundary_only": true
+    },
+    {
+      "name": "lidl",
+      "aliases": [
+        "lidl"
+      ],
+      "official_domains": [
+        "lidl.com",
+        "lidl.pl",
+        "lidl.de",
+        "lidl.co.uk",
+        "lidl.fr",
+        "lidl.es",
+        "lidl.it",
+        "lidl.nl"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "inpost",
+      "aliases": [
+        "inpost"
+      ],
+      "official_domains": [
+        "inpost.pl",
+        "inpost.co.uk",
+        "inpost.fr",
+        "inpost.it",
+        "inpost.es"
+      ]
+    },
+    {
+      "name": "pocztapolska",
+      "aliases": [
+        "pocztapolska",
+        "poczta"
+      ],
+      "boundary_aliases": [
+        "poczta"
+      ],
+      "official_domains": [
+        "poczta-polska.pl"
+      ]
+    },
+    {
+      "name": "pkobp",
+      "aliases": [
+        "pkobp",
+        "pkobiznes",
+        "ipko"
+      ],
+      "official_domains": [
+        "pkobp.pl",
+        "ipko.pl",
+        "pkobiznes.pl"
+      ]
+    },
+    {
+      "name": "allegro",
+      "aliases": [
+        "allegro",
+        "allegrolokalnie"
+      ],
+      "official_domains": [
+        "allegro.pl",
+        "allegrolokalnie.pl"
+      ]
+    },
+    {
+      "name": "vinted",
+      "aliases": [
+        "vinted"
+      ],
+      "official_domains": [
+        "vinted.com",
+        "vinted.pl",
+        "vinted.fr",
+        "vinted.de",
+        "vinted.co.uk",
+        "vinted.es",
+        "vinted.it",
+        "vinted.nl"
+      ]
+    },
+    {
+      "name": "santander",
+      "aliases": [
+        "santander"
+      ],
+      "official_domains": [
+        "santander.com",
+        "santander.co.uk",
+        "santander.es",
+        "santander.pl",
+        "santanderbank.com"
+      ]
+    },
+    {
+      "name": "mbank",
+      "aliases": [
+        "mbank"
+      ],
+      "official_domains": [
+        "mbank.pl",
+        "mbank.cz",
+        "mbank.sk"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "pekao",
+      "aliases": [
+        "pekao",
+        "pekao24"
+      ],
+      "official_domains": [
+        "pekao.com.pl",
+        "pekao24.pl"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "ingbank",
+      "aliases": [
+        "ingbank",
+        "ingbankslaski"
+      ],
+      "official_domains": [
+        "ing.com",
+        "ing.pl",
+        "ing.nl",
+        "ing.de",
+        "ing.be",
+        "ing.es"
+      ]
+    },
+    {
+      "name": "bestbuy",
+      "aliases": [
+        "bestbuy"
+      ],
+      "official_domains": [
+        "bestbuy.com",
+        "bestbuy.ca"
+      ]
+    },
+    {
+      "name": "walmart",
+      "aliases": [
+        "walmart"
+      ],
+      "official_domains": [
+        "walmart.com",
+        "walmart.ca"
+      ]
+    },
+    {
+      "name": "ebay",
+      "aliases": [
+        "ebay"
+      ],
+      "official_domains": [
+        "ebay.com",
+        "ebay.co.uk",
+        "ebay.de",
+        "ebay.fr",
+        "ebay.it",
+        "ebay.es",
+        "ebay.ca",
+        "ebay.com.au",
+        "ebay.pl"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "etsy",
+      "aliases": [
+        "etsy"
+      ],
+      "official_domains": [
+        "etsy.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "ikea",
+      "aliases": [
+        "ikea"
+      ],
+      "official_domains": [
+        "ikea.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "spotify",
+      "aliases": [
+        "spotify"
+      ],
+      "official_domains": [
+        "spotify.com"
+      ]
+    },
+    {
+      "name": "twitch",
+      "aliases": [
+        "twitch",
+        "twitchtv"
+      ],
+      "boundary_aliases": [
+        "twitch"
+      ],
+      "official_domains": [
+        "twitch.tv"
+      ]
+    },
+    {
+      "name": "uniswap",
+      "aliases": [
+        "uniswap"
+      ],
+      "official_domains": [
+        "uniswap.org"
+      ]
+    },
+    {
+      "name": "pancakeswap",
+      "aliases": [
+        "pancakeswap"
+      ],
+      "official_domains": [
+        "pancakeswap.finance"
+      ]
+    },
+    {
+      "name": "ledger",
+      "aliases": [
+        "ledger",
+        "ledgerlive"
+      ],
+      "boundary_aliases": [
+        "ledger"
+      ],
+      "official_domains": [
+        "ledger.com"
+      ]
+    },
+    {
+      "name": "trezor",
+      "aliases": [
+        "trezor"
+      ],
+      "official_domains": [
+        "trezor.io"
+      ]
+    },
+    {
+      "name": "phantom",
+      "aliases": [
+        "phantom",
+        "phantomwallet"
+      ],
+      "boundary_aliases": [
+        "phantom"
+      ],
+      "official_domains": [
+        "phantom.app",
+        "phantom.com"
+      ]
+    },
+    {
+      "name": "kraken",
+      "aliases": [
+        "kraken"
+      ],
+      "boundary_only": true,
+      "official_domains": [
+        "kraken.com"
+      ]
+    },
+    {
+      "name": "kucoin",
+      "aliases": [
+        "kucoin"
+      ],
+      "official_domains": [
+        "kucoin.com"
+      ]
+    },
+    {
+      "name": "bitget",
+      "aliases": [
+        "bitget"
+      ],
+      "official_domains": [
+        "bitget.com"
+      ]
+    },
+    {
+      "name": "revolut",
+      "aliases": [
+        "revolut"
+      ],
+      "official_domains": [
+        "revolut.com"
+      ]
+    },
+    {
+      "name": "wise",
+      "aliases": [
+        "wise",
+        "transferwise"
+      ],
+      "boundary_aliases": [
+        "wise"
+      ],
+      "official_domains": [
+        "wise.com"
+      ]
+    },
+    {
+      "name": "klarna",
+      "aliases": [
+        "klarna"
+      ],
+      "official_domains": [
+        "klarna.com"
+      ]
+    },
+    {
+      "name": "dpd",
+      "aliases": [
+        "dpd"
+      ],
+      "official_domains": [
+        "dpd.com",
+        "dpd.co.uk",
+        "dpd.de",
+        "dpd.pl",
+        "dpd.fr"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "gls",
+      "aliases": [
+        "gls"
+      ],
+      "official_domains": [
+        "gls-group.eu",
+        "gls-group.com",
+        "gls-poland.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "evri",
+      "aliases": [
+        "evri"
+      ],
+      "boundary_only": true,
+      "official_domains": [
+        "evri.com"
+      ]
+    },
+    {
+      "name": "postnord",
+      "aliases": [
+        "postnord"
+      ],
+      "official_domains": [
+        "postnord.com",
+        "postnord.se",
+        "postnord.dk",
+        "postnord.no"
+      ]
+    },
+    {
+      "name": "chronopost",
+      "aliases": [
+        "chronopost"
+      ],
+      "official_domains": [
+        "chronopost.fr"
+      ]
+    },
+    {
+      "name": "correos",
+      "aliases": [
+        "correos"
+      ],
+      "official_domains": [
+        "correos.es"
+      ]
+    },
+    {
+      "name": "poste",
+      "aliases": [
+        "poste",
+        "posteitaliane"
+      ],
+      "boundary_aliases": [
+        "poste"
+      ],
+      "official_domains": [
+        "poste.it"
+      ]
+    },
+    {
+      "name": "bpost",
+      "aliases": [
+        "bpost"
+      ],
+      "official_domains": [
+        "bpost.be"
+      ]
+    },
+    {
+      "name": "naver",
+      "aliases": [
+        "naver"
+      ],
+      "official_domains": [
+        "naver.com"
+      ],
+      "boundary_only": true
+    },
+    {
+      "name": "rakuten",
+      "aliases": [
+        "rakuten"
+      ],
+      "official_domains": [
+        "rakuten.co.jp",
+        "rakuten.com"
+      ]
+    },
+    {
+      "name": "mercari",
+      "aliases": [
+        "mercari"
+      ],
+      "official_domains": [
+        "mercari.com",
+        "mercari.jp"
+      ]
+    },
+    {
+      "name": "intuit",
+      "aliases": [
+        "intuit"
+      ],
+      "official_domains": [
+        "intuit.com"
+      ]
+    },
+    {
+      "name": "turbotax",
+      "aliases": [
+        "turbotax"
+      ],
+      "official_domains": [
+        "turbotax.intuit.com"
+      ]
+    },
+    {
+      "name": "xfinity",
+      "aliases": [
+        "xfinity"
+      ],
+      "official_domains": [
+        "xfinity.com"
+      ]
+    },
+    {
+      "name": "vodafone",
+      "aliases": [
+        "vodafone"
+      ],
+      "official_domains": [
+        "vodafone.com",
+        "vodafone.co.uk",
+        "vodafone.de",
+        "vodafone.it",
+        "vodafone.es"
+      ]
+    },
+    {
+      "name": "telekom",
+      "aliases": [
+        "telekom"
+      ],
+      "official_domains": [
+        "telekom.de",
+        "telekom.com"
+      ]
+    },
+    {
+      "name": "verizon",
+      "aliases": [
+        "verizon"
+      ],
+      "official_domains": [
+        "verizon.com"
+      ]
+    },
+    {
+      "name": "tmobile",
+      "aliases": [
+        "tmobile",
+        "t-mobile"
+      ],
+      "official_domains": [
+        "t-mobile.com"
+      ]
+    },
+    {
+      "name": "disneyplus",
+      "aliases": [
+        "disneyplus"
+      ],
+      "official_domains": [
+        "disneyplus.com"
+      ]
+    }
+  ]
+}

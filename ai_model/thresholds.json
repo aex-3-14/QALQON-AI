@@ -1,0 +1,68 @@
+{
+  "t_low": 0.4026472270488739,
+  "t_high": 0.673464834690094,
+  "comparison": ">=",
+  "ort_version": "1.20.0",
+  "model_sha256": "ad3e844ee538a2095d776be39dae1a891746aed927925accf366d79cd8aae3f0",
+  "ort_bytes": 5914160,
+  "onnx_bytes": 4145404,
+  "infra_feature_count": 22,
+  "infra_feature_names": [
+    "inf_is_pure_transit_cdn_suffix",
+    "inf_is_abused_multitenant_paas",
+    "inf_is_non_paas_private_suffix",
+    "inf_tenant_label_count",
+    "inf_exact_service_label_count",
+    "inf_leftmost_is_exact_service_role",
+    "inf_service_prefix_with_hyphen_suspicious",
+    "inf_service_prefix_in_sld_flag",
+    "inf_tech_token_count",
+    "inf_tech_token_ratio",
+    "inf_has_region_or_version_token",
+    "inf_has_cdn_edge_code_pattern",
+    "inf_label_len_regularity",
+    "inf_tenant_hyphen_chain_max",
+    "inf_tenant_strong_lure_count",
+    "inf_tenant_brand_conflict",
+    "inf_transit_cdn_x_clean_tenant",
+    "inf_service_role_x_clean_icann",
+    "inf_entropy_x_transit_cdn",
+    "inf_entropy_x_abused_or_uncommon",
+    "inf_paas_x_lure_or_brand",
+    "inf_sub_depth_x_tech_ratio"
+  ],
+  "calibration_counts": {
+    "benign": {
+      "allow": 22509,
+      "warn": 287,
+      "block": 56
+    },
+    "phishing": {
+      "allow": 2872,
+      "warn": 687,
+      "block": 9140
+    }
+  },
+  "block_fpr_cap": 0.00245,
+  "warn_or_block_fpr_cap": 0.015,
+  "profiles": {
+    "strict_0.1pct_fpr": {
+      "target_fpr": 0.001,
+      "val_cal_recall": 0.683755,
+      "val_cal_fpr": 0.000963,
+      "threshold": 0.8814547657966614
+    },
+    "balanced_0.25pct_fpr": {
+      "target_fpr": 0.00245,
+      "val_cal_recall": 0.719742,
+      "val_cal_fpr": 0.002451,
+      "threshold": 0.673464834690094
+    },
+    "high_recall_1pct_fpr": {
+      "target_fpr": 0.01,
+      "val_cal_recall": 0.762501,
+      "val_cal_fpr": 0.009977,
+      "threshold": 0.44662240147590637
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Logs & local environment secrets
+*.log
+.env
+.env.*
