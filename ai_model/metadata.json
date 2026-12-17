@@ -1,9 +1,9 @@
 {
-  "bundle_version": "FUSION-3",
-  "architecture": "fusion3_infra_residual_oof",
+  "bundle_version": "FUSION-5.1",
+  "architecture": "fusion5_1_compact_int8",
   "ort_version": "1.20.0",
-  "model_file": "model_int8.ort",
-  "model_sha256": "ad3e844ee538a2095d776be39dae1a891746aed927925accf366d79cd8aae3f0",
+  "model_file": "fusion5_1_compact_int8.ort",
+  "model_sha256": "f74a9b5d39a3a0772aaff7b36572189ae017e8b53b6f7ed8ab4a59b97079be20",
   "offline_only": true,
   "supports_swift_offload": true,
   "local_blocklist_entries": 1,
@@ -14,20 +14,23 @@
     "char_ids": 80,
     "infra_features": 22
   },
-  "t_low": 0.4026472270488739,
-  "t_high": 0.673464834690094,
-  "total_size_bytes": 7702747,
-  "total_size_mb": 7.346,
+  "t_low": 0.6815175414085388,
+  "t_high": 0.82,
+  "total_size_bytes": 13204138,
+  "total_size_mb": 12.592,
   "file_sizes_bytes": {
     "brands.json": 42376,
+    "fusion5_1_compact_int8.ort": 11249128,
     "infra_taxonomy.json": 13859,
+    "infra_taxonomy_v5_1.json": 19672,
     "local_blocklist.json.gz": 74,
-    "markov_tables.bin": 1541876,
-    "metadata.json": 921,
-    "model_int8.ort": 5914160,
+    "markov_tables.bin": 1640416,
+    "metadata.json": 1056,
+    "onelink_allowlist_v5_1.json": 1707,
     "psl_rules.json.gz": 47235,
-    "suffix_priors.json.gz": 13852,
-    "thresholds.json": 1880,
-    "token_priors.json.gz": 126514
+    "suffix_priors.json.gz": 15166,
+    "thresholds.json": 3669,
+    "token_priors.json.gz": 145494,
+    "uzbekistan_brands_v5_1.yaml": 24286
   }
 }

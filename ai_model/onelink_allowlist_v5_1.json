@@ -1,0 +1,61 @@
+{
+  "version": "5.1.0",
+  "match_mode": "exact_host",
+  "notes": "Verified official AppsFlyer *.onelink.me deep-link subdomains. Exact host match only; bare subdomains return HTTP 404 without template ID path.",
+  "hosts": [
+    {
+      "host": "uzum.onelink.me",
+      "brand": "Uzum",
+      "region": "UZ",
+      "verified_source": "uzum.com / uzum.uz official app links"
+    },
+    {
+      "host": "anorbank.onelink.me",
+      "brand": "Anorbank",
+      "region": "UZ",
+      "verified_source": "anorbank.uz official mobile banking links"
+    },
+    {
+      "host": "beepul.onelink.me",
+      "brand": "Beepul",
+      "region": "UZ",
+      "verified_source": "beepul.uz / Beeline Uzbekistan official app links"
+    },
+    {
+      "host": "solfy.onelink.me",
+      "brand": "Solfy",
+      "region": "UZ",
+      "verified_source": "NBU / Solfy official installment app links"
+    },
+    {
+      "host": "birmarket.onelink.me",
+      "brand": "Birmarket",
+      "region": "AZ/Region",
+      "verified_source": "birmarket.az / Umico official app links"
+    },
+    {
+      "host": "bybit.onelink.me",
+      "brand": "Bybit",
+      "region": "Global",
+      "verified_source": "Bybit official app distribution links"
+    },
+    {
+      "host": "kotakapp.onelink.me",
+      "brand": "Kotak Mahindra Bank",
+      "region": "IN",
+      "verified_source": "Kotak official mobile banking app links"
+    },
+    {
+      "host": "fifaapp.onelink.me",
+      "brand": "FIFA",
+      "region": "Global",
+      "verified_source": "FIFA official app links"
+    },
+    {
+      "host": "tving.onelink.me",
+      "brand": "TVING",
+      "region": "KR",
+      "verified_source": "TVING official streaming app links"
+    }
+  ]
+}
